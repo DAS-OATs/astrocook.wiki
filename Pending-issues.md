@@ -1,0 +1,1 @@
+* Merging the spec1d and Spec classes
