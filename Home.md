@@ -1,3 +1,3 @@
 Welcome to the astrocook wiki!
 
-[[Pending issues]]
+[[To do list]]
